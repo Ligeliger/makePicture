@@ -1,0 +1,57 @@
+<div id="aiModal">
+    <div>
+        <span style="font-weight:bold;font-size:18px">批量生图</span>
+        <div id="aiCloseBtn" >X</div>
+    </div>
+    <div class="table-wrapper">
+            <table>
+                  <thead>
+                        <tr>
+                              <th style="width:5%"></th>
+                              <th style="width:50%">生成文本</th>
+                              <th style="width:30%">下载路径</th>
+                              <th style="width:15%">进度</th>
+                        </tr>
+                  </thead>
+                  <tbody id="aiTbody"></tbody>
+            </table>
+    </div>
+
+    <div class='aiOpt'>
+            <div class='aiOpt-1'>
+                  <span>生成次数：</span>
+                  <div class="aiSelect">
+                        <input id="aiNumber"/>
+                        <div>次</div>
+                  </div>
+            </div>
+            
+            <div class='aiOpt-2'>
+                  <span style="width:150px;">是否下载图片：</span>
+                  <div id="downloadOpt"></div>
+            </div>
+      </div>      
+    <div class='aiOpt'>
+            <div class='aiOpt-1'>
+                  <span>间隔时间：</span>
+                  <div class="aiSelect">
+                        <input id="aiInterval"/>
+                        <div>秒</div>
+                  </div>
+            </div>
+            <div class='aiOpt-2'>
+                  <span style="width:150px;">是否创建文件夹：</span>
+                  <div id="folderOpt"></div>
+                  <div id="folderName"></div>
+            </div>
+      </div>
+
+    
+
+    <div class="aiBtn">
+            <div id="start">开始生成</div>
+            <div id="stop">停止生成</div>
+    </div>
+
+</div>
+<div id="aiModalOverlay"></div>

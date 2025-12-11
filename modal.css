@@ -1,0 +1,179 @@
+
+/*遮罩层样式设置*/
+#aiModalOverlay{
+      position:fixed;
+      top:0px;left:0px;
+      width:100%;height:100%;
+      background-color:black;opacity:50%;
+      z-index: 9998;
+}
+
+/*aiModal样式设置*/
+#aiModal{
+      padding:25px;width:850px;height:980px;
+      position:fixed;top:50%;left:50%;transform: translate(-50%, -50%);
+      /*transform不能分开写x、y写两遍，后面会覆盖前面的*/
+      background-color:white;
+      z-index: 9999;
+
+}
+
+/*禁用效果*/
+.is-disabled {
+     pointer-events: none; /* 阻止所有鼠标事件 */
+     opacity: 0.5; /* 视觉上变灰 */
+     cursor: default;
+}
+
+/*顶部div内样式设置*/
+#aiCloseBtn{
+      width:40px;height:40px;border-radius:50%;
+      position:fixed;top:15px;right:15px;
+      font-size:22px;text-align:center;line-height:40px;
+      cursor:pointer;
+      color: #333;
+}
+
+
+/*表格内样式设置*/
+.table-wrapper{
+      width:100%;
+      height:730px;
+      overflow:auto;
+      margin-bottom:10px;
+      margin-top:8px;
+}
+
+#aiModal table{
+      width:100%;
+      /*不能设置固定表格高度，否则如果行数少，每行会被自动拉伸来撑满表格高度*/
+      border-collapse: collapse;/*相邻单元格边框合并，此时table的border-spacing值无效*/
+      /*另一个值是separate 表示相邻单元格边框不合并，此时table的border-spacing值生效*/
+      table-layout: fixed;/*固定布局，单元格的列宽与表头列宽一致*/
+      border-spacing:0px;
+      position:relative;
+}
+#aiModal th{
+      position: sticky;   /* 固定表头 */
+      top: 0;
+      background-color: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 3px;
+      border: 1px solid black;
+      font-size:16px;
+}
+#aiModal td{
+      text-align:center;
+      height:80px;
+      border:1px solid black;
+      font-size:16px;
+}
+#aiModal textarea{
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+      border:0px;
+      padding:8px;
+      resize: none;
+      text-align: center;/*文本水平居中*/
+      overflow: auto;
+      font-size:16px;
+}
+
+/*第三、四个div样式设置*/
+.aiOpt{
+      width:100%;height:50px;margin-top:15px;
+      display: flex;align-items:center;
+}
+.aiOpt-1{
+      width:200px;height:100%;
+      display: flex;justify-content:center;align-items:center;
+      margin-left:10px;
+      text-align:center;
+}
+.aiSelect{
+      border:1px solid black;
+      border-radius:5px;
+      width:70px;height:30px;
+      display: flex;justify-content:center;align-items:center;
+}
+
+#aiNumber,#aiInterval{
+      text-align:center;
+      font-size:16px;
+      line-height:30px;
+      width:50%;height:100%;
+      border-right:1px solid  #f0f0f0;
+      
+}
+
+.aiSelect div{
+      width:50%;height:100%;
+      text-align:center;
+      line-height:30px;
+      font-size:16px;
+}
+.aiOpt span{
+      font-size:16px;
+}
+
+#downloadOpt,#folderOpt{
+      width:28px;height:28px;
+      border:1px solid black;
+      border-radius:50%;
+      cursor:pointer;
+}
+
+.aiOpt-2{
+      width:500px;height:100%;
+      display: flex;align-items:center;
+      margin-left:80px;
+      text-align:center;
+}
+.addfolderOpt{
+      background-color:black;
+      margin-right:8px;
+}
+#folderName{
+      width:300px;height:30px;
+      font-size:16px;
+      line-height:30px;text-align:center;
+      border:1px solid black;
+      border-radius:3px;
+      overflow:hidden;
+      display:none;
+}
+
+
+/*第五个div样式设置*/
+.aiBtn{
+      width:100%;height:30px;margin-top:10px;
+      display: flex;justify-content: space-between;align-items:center;
+      margin-bottom:20px;
+}
+
+.aiBtn>#start,.aiBtn>#stop{
+      width:120px;height:40px;border-radius:5px;
+      border:1px solid #333;
+      font-size:18px;
+      margin-left:150px;
+      margin-right:150px;
+      text-align:center;
+      line-height:40px;
+      cursor:pointer;
+      background-color: #f5f5f5;
+      color: #333;
+}
+
+/* 按钮鼠标移入 */
+#stop:hover,#start:hover,#aiCloseBtn:hover {
+      background-color: #e9e9e9;
+      border-color: #c7c7c7;
+}
+
+/* 按钮鼠标按下 */
+#stop:active,#start:active,#aiCloseBtn:active {
+      background-color: #dcdcdc;
+      transform: scale(0.97);
+}

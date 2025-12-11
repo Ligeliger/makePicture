@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Create-image",
+  "version": "1.0",
+  "description": "Automatically generate images",
+  "action": {},
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab", "scripting","downloads","storage"],
+  "host_permissions": ["<all_urls>"],
+
+  "web_accessible_resources": [
+  {
+    "resources": ["modal.html","modal.css"],
+    "matches": ["<all_urls>"]
+  }
+]
+
+}
